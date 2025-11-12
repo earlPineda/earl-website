@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earl - Store Your Messages and Pictures</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Welcome to Earl</h1>
+        <div class="auth-section">
+            <input type="password" id="password" placeholder="Enter password to access">
+            <button id="auth-btn">Access</button>
+        </div>
+        <div id="main-content" class="hidden">
+            <div class="input-section">
+                <textarea id="message-input" placeholder="Enter your message"></textarea>
+                <input type="file" id="picture-input" accept="image/*">
+                <button id="save-btn">Save</button>
+            </div>
+            <div id="stored-items" class="items-container"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
